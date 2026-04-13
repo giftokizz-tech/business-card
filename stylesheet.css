@@ -1,0 +1,40 @@
+@keyframes myanimate{
+        from {background-color: #5db7de;}
+        to {background-color: #595758;}
+        
+    }
+
+
+
+body{
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.img{
+    width: 150px;
+    height: 150px;
+}
+.card {
+    padding: 20px;
+    margin: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin: 0 auto;
+    color: #2b2839;
+    background-color: #5db7de;
+    border-bottom: 7px solid #595758;
+    border-radius: 10px;
+    animation: myanimate 3s;
+
+
+}
+.dotted-line {
+    border: dotted 1px blue;
+}
+.center{
+    text-align: center;
+}
+.shadow{
+     text-shadow: 2px 2px 3px #595758;
+}
